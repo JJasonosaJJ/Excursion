@@ -9,11 +9,13 @@ html {
 }
 
 body {
+    position: relative;
     background-color: black;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding-bottom: 50px;
 }
 
 
@@ -26,9 +28,34 @@ h1 {
     margin: 40px auto;
 }
 
+h2 {
+    color: white;
+    font-size: 42px;
+    font-weight: 300;
+    margin: 30px;
+}
+
 a {
     display: block;
     color: aquamarine;
     font-size: 16px;
     margin: 0 auto 30px;
+}
+
+p {
+    color: gray;
+    font-size: 21px;
+    margin: 0 0 25px;
+}
+
+#footer {
+    color: gray;
+    position: absolute;
+    right: 1%;
+    bottom: 0;
+
+}
+
+#camp {
+    margin: 25px;
 }
